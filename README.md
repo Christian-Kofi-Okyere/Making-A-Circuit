@@ -1,4 +1,4 @@
-## Project1_cokyer26
+## Making A Circuit
 
 This repository contains a small collection of Quartus/Altera projects for a CS232 assignment. It includes three block-diagram (BDF) designs and associated testbench and support files.
 
@@ -20,13 +20,3 @@ How to open and run
 Quick tips
 - Back up `.bdf` files before editing with a text editor.
 - The BDF files include Altera copyright headers — respect licensing when using Altera/Intel tools.
-
-If you want, I can:
-- Add more detailed build/simulation steps for your OS and tool versions (e.g., ModelSim commands on macOS).
-- Generate a minimal Quartus project file skeleton to make opening the designs faster.
-
-Files added:
-- `README.md` — this file.
-
-Contact
-If you'd like changes or extra details (simulation commands, screenshots, or a short how-to), tell me which project to document first.
