@@ -1,0 +1,35 @@
+-- Christian Okyere
+-- Fall 2023
+-- CS 232 Project1_Primer
+-- Test file for the primer
+
+library ieee;
+use ieee.std_logic_1164.all;
+
+entity testbench is
+end testbench;
+
+architecture one of testbench is
+
+  signal A, B, C, D, F: std_logic;
+
+  component prime
+  port( 
+    A :  IN  STD_LOGIC;
+    B :  IN  STD_LOGIC;
+	 C :  IN  STD_LOGIC;
+	 D :  IN  STD_LOGIC;
+    F :  OUT  STD_LOGIC
+    );
+  end component;
+
+begin
+
+A <= '0', '1' after 75 ns, '0' after 100 ns, '1' after 150 ns, '0' after 175 ns;
+B <= '0', '1' after 25 ns, '0' after 50 ns, '1' after 125 ns;
+C <= '1' after 30 ns, '0' after 90 ns, '1' after 160 ns;
+D <= '1' after 40 ns, '0' after 80 ns, '1' after 110 ns, '0' after 170 ns;
+
+T0: prime port map(A, B, C, D, F);
+
+end one;
